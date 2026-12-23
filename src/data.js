@@ -3,7 +3,7 @@ import { getPermalink } from './utils/permalinks';
 export const headerData = {
   links: [
     { text: 'Home', href: getPermalink('/') },
-    { text: 'Book Now', href: 'https://www.massagebook.com/therapists/restorativebodyworkatx', target: '_blank' },
+    { text: 'Book Now', href: 'https://restorativebodyworkatx.as.me/schedule/f963bfc2', target: '_blank' },
     { text: 'Services', href: getPermalink('/services') },
     { text: 'About', href: getPermalink('/about') },
     { text: 'Contact', href: getPermalink('/contact') },
